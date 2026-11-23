@@ -1,0 +1,83 @@
+body {
+  background-color: #F1F5F9;
+  padding: 40px;
+}
+
+.container {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #0F172A;
+  text-align: center;
+}
+
+.intro {
+  color: #64748B;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.card {
+  background-color: #FFFFFF;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #CBD5E1;
+  border-right-width: 5px;
+  border-radius: 10px;
+  line-height: 1.6;
+}
+
+.card-blue {
+  border-right-color: #0369A1;
+}
+
+.card-green {
+  border-right-color: #15803D;
+}
+
+h2 {
+  color: #0F172A;
+  margin: 10px 0 6px;
+}
+
+.card p {
+  color: #64748B;
+  margin: 0 0 8px;
+}
+
+.badge {
+  font-size: 13px;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.badge-blue {
+  background-color: #E0F2FE;
+  color: #0369A1;
+}
+
+.badge-green {
+  background-color: #DCFCE7;
+  color: #15803D;
+}
+
+.btn {
+  display: inline-block;
+  color: #FFFFFF;
+  padding: 8px 24px;
+  margin-top: 6px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-blue {
+  background-color: #0369A1;
+}
+
+.btn-green {
+  background-color: #15803D;
+}

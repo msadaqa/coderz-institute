@@ -1,0 +1,83 @@
+body {
+    background-color: #F8FAFC;
+    padding: 30px;
+}
+
+h1 {
+    color: #0F172A;
+}
+
+.board {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.column {
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #F1F5F9;
+    padding: 15px;
+    border: 1px solid #CBD5E1;
+    border-radius: 12px;
+}
+
+.column-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h2 {
+    color: #0F172A;
+    margin: 0;
+}
+
+.count {
+    padding: 6px 12px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 15px;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+}
+
+h3 {
+    color: #0F172A;
+    margin: 0;
+}
+
+.card p {
+    color: #64748B;
+}
+
+.tag {
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.start .count,
+.start .tag {
+    background-color: #DBEAFE;
+    color: #1D4ED8;
+}
+
+.progress .count,
+.progress .tag {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.done .count,
+.done .tag {
+    background-color: #DCFCE7;
+    color: #166534;
+}

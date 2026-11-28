@@ -1,0 +1,79 @@
+body {
+    background-color: #F5F3FF;
+    padding: 30px;
+}
+
+.card {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+    max-width: 650px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 25px;
+    border: 1px solid #CBD5E1;
+    border-radius: 16px;
+}
+
+.photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 14px;
+}
+
+.details {
+    flex: 1 1 250px;
+}
+
+h1 {
+    color: #183B42;
+    margin: 0;
+}
+
+.role {
+    color: #6D28D9;
+    font-weight: bold;
+}
+
+.description {
+    color: #64748B;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tag {
+    background-color: #EDE9FE;
+    color: #6D28D9;
+    font-weight: bold;
+    padding: 6px 14px;
+    border-radius: 8px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn {
+    padding: 10px 26px;
+    border: 2px solid #6D28D9;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background-color: #6D28D9;
+    color: #FFFFFF;
+}
+
+.btn-outline {
+    background-color: #FFFFFF;
+    color: #6D28D9;
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة الطالب</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <header>
+      <div>
+        <h2>أكاديمية الويب</h2>
+        <p>لوحة الطالب</p>
+      </div>
+      <input class="search" type="text" placeholder="ابحث عن درس أو دورة">
+      <div class="student">
+        <span class="avatar">م</span>
+        <div>
+          <b>محمد صدقة</b>
+          <p>مسار تطوير الويب</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard">
+
+      <div class="menu">
+        <p>القائمة</p>
+        <a href="#welcome" class="active">نظرة عامة</a>
+        <a href="#stats">إحصائياتي</a>
+        <a href="#courses">دوراتي <span class="tag">٥</span></a>
+        <a href="#dates">المواعيد <span class="tag">٣</span></a>
+      </div>
+
+      <main>
+        <div class="welcome" id="welcome">
+          <div>
+            <p>الأسبوع الثالث في مسار تطوير الويب</p>
+            <h2>أهلًا محمد، تابع من حيث توقفت</h2>
+            <p>أنهيت ٦٠٪ من دورة Flexbox، وتبقّت ٤ دروس قبل أن تبدأ مرحلة التنسيق في مشروعك.</p>
+          </div>
+          <a href="#courses" class="btn">تابع التعلّم</a>
+        </div>
+
+        <div class="stats" id="stats">
+          <div class="box">
+            <p>دروس مكتملة</p>
+            <h2>٢٤</h2>
+            <p>٤ دروس هذا الأسبوع</p>
+          </div>
+          <div class="box">
+            <p>ساعات التعلّم</p>
+            <h2>١٨</h2>
+            <p>خلال هذا الشهر</p>
+          </div>
+          <div class="box">
+            <p>أيام متتالية</p>
+            <h2>٧</h2>
+            <p>أطول سلسلة لك</p>
+          </div>
+          <div class="box">
+            <p>متوسط الاختبارات</p>
+            <h2>٨٥٪</h2>
+            <p>في آخر ٣ اختبارات</p>
+          </div>
+        </div>
+
+        <div class="row" id="courses">
+          <h2>دوراتي</h2>
+          <p>٥ دورات مسجّلة</p>
+        </div>
+
+        <div class="courses">
+
+          <div class="box card featured">
+            <div class="row">
+              <span class="code">مشروع</span>
+              <span class="tag">المرحلة ٣ من ٣</span>
+            </div>
+            <h3>مشروع الصفحة الشخصية</h3>
+            <p>اجمع ما تعلّمته في صفحة واحدة: شريط تنقّل، وبطاقات لأعمالك، ونموذج تواصل يعمل على كل الشاشات.</p>
+            <p class="step"><span class="circle">✓</span> تخطيط أقسام الصفحة على الورق</p>
+            <p class="step"><span class="circle">✓</span> بناء الهيكل باستخدام HTML</p>
+            <p class="step"><span class="circle">٣</span> التنسيق والتجاوب باستخدام Flexbox وGrid</p>
+            <div class="bar"><div style="width: 65%;"></div></div>
+            <div class="row">
+              <span>مرحلتان من ٣</span>
+              <span>٦٥٪</span>
+            </div>
+            <a href="#" class="btn">متابعة المشروع</a>
+          </div>
+
+          <div class="box card">
+            <div class="row">
+              <span class="code">HTML</span>
+              <span class="tag">مكتملة</span>
+            </div>
+            <h3>بناء صفحات الويب</h3>
+            <p>العناوين والفقرات والروابط والصور والنماذج.</p>
+            <div class="bar"><div style="width: 100%;"></div></div>
+            <div class="row">
+              <span>٨ من ٨ دروس</span>
+              <span>١٠٠٪</span>
+            </div>
+          </div>
+
+          <div class="box card">
+            <div class="row">
+              <span class="code">CSS</span>
+              <span class="tag">قيد التعلّم</span>
+            </div>
+            <h3>تنسيق الصفحة</h3>
+            <p>الألوان والخطوط والمسافات ونموذج الصندوق.</p>
+            <div class="bar"><div style="width: 80%;"></div></div>
+            <div class="row">
+              <span>٨ من ١٠ دروس</span>
+              <span>٨٠٪</span>
+            </div>
+          </div>
+
+          <div class="box card">
+            <div class="row">
+              <span class="code">Flex</span>
+              <span class="tag">قيد التعلّم</span>
+            </div>
+            <h3>ترتيب العناصر</h3>
+            <p>المحاذاة والتوزيع والالتفاف داخل صف أو عمود.</p>
+            <div class="bar"><div style="width: 60%;"></div></div>
+            <div class="row">
+              <span>٦ من ١٠ دروس</span>
+              <span>٦٠٪</span>
+            </div>
+          </div>
+
+          <div class="box card">
+            <div class="row">
+              <span class="code">Grid</span>
+              <span class="tag">بدأت حديثًا</span>
+            </div>
+            <h3>الصفوف والأعمدة</h3>
+            <p>شبكات البطاقات والمناطق المسمّاة والتجاوب.</p>
+            <div class="bar"><div style="width: 30%;"></div></div>
+            <div class="row">
+              <span>٣ من ١٠ دروس</span>
+              <span>٣٠٪</span>
+            </div>
+          </div>
+
+          <div class="box card add">
+            <span class="circle">+</span>
+            <h3>أضف دورة جديدة</h3>
+            <p>دورتا JavaScript وGit بانتظارك.</p>
+          </div>
+
+        </div>
+      </main>
+
+      <div class="box upcoming" id="dates">
+        <h3>المواعيد القادمة</h3>
+        <div class="event">
+          <div class="date"><b>١٣</b>ديسمبر</div>
+          <div>
+            <b>تسليم تطبيق Grid</b>
+            <p>الأحد، ١١:٥٩ مساءً</p>
+          </div>
+        </div>
+        <div class="event">
+          <div class="date"><b>١٥</b>ديسمبر</div>
+          <div>
+            <b>اختبار Flexbox القصير</b>
+            <p>الثلاثاء، ٦:٠٠ مساءً</p>
+          </div>
+        </div>
+        <div class="event">
+          <div class="date"><b>١٧</b>ديسمبر</div>
+          <div>
+            <b>مراجعة المشروع مع المدرّب</b>
+            <p>الخميس، ٥:٣٠ مساءً</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="row">
+      <p>أكاديمية الويب — لوحة الطالب</p>
+      <p>بيانات تجريبية لأغراض التدريب.</p>
+    </footer>
+
+  </div>
+</body>
+
+</html>

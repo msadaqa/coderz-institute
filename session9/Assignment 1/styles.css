@@ -1,0 +1,163 @@
+body {
+    background-color: #F4F6F8;
+    color: #193344;
+    font-family: Tahoma, Arial;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 0 20px;
+    border-radius: 12px;
+}
+
+.header h1 {
+    color: #125E60;
+    margin: 0;
+}
+
+.header p {
+    color: #526775;
+    margin: 0;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.links a {
+    color: #193344;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: #E5F3F0;
+    border: 1px solid #C4E2DD;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 30px 0;
+}
+
+.label {
+    color: #125E60;
+}
+
+.text {
+    color: #405E69;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title p {
+    color: #526775;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 24px;
+    column-gap: 16px;
+    align-items: start;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #DCE4E9;
+    border-radius: 12px;
+}
+
+.card p {
+    color: #526775;
+}
+
+.top,
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.code {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 50px;
+    background-color: #E5F3F0;
+    color: #125E60;
+    border-radius: 6px;
+}
+
+.level {
+    background-color: #F0F3F6;
+    color: #405766;
+    padding: 0 12px;
+    border-radius: 20px;
+}
+
+.bottom {
+    border-top: 1px solid #E3E9EE;
+}
+
+.banner {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #193D50;
+    color: #FFFFFF;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.banner p {
+    color: #DCE9EF;
+}
+
+.badge {
+    background-color: #FFFFFF;
+    color: #193344;
+    padding: 0 12px;
+    border-radius: 20px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    color: #526775;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

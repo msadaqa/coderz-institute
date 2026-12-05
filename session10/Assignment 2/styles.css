@@ -1,0 +1,141 @@
+body {
+    background-color: #F1F7F6;
+    color: #163A3B;
+    font-family: Tahoma, Arial;
+    line-height: 1.7;
+    margin: 0;
+    padding-bottom: 90px;
+}
+
+p {
+    color: #587472;
+    margin: 0;
+}
+
+.container {
+    width: 92%;
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #CFE3DF;
+}
+
+.logo {
+    color: #0F766E;
+}
+
+.intro {
+    margin: 40px 0;
+}
+
+.label {
+    color: #0F766E;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.box {
+    background-color: #FFFFFF;
+    border: 1px solid #CFE3DF;
+    border-radius: 14px;
+}
+
+.schedule {
+    height: 300px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+.schedule h2 {
+    position: sticky;
+    top: 0;
+    background-color: #0F766E;
+    color: #FFFFFF;
+    padding: 15px 20px;
+    margin: 0;
+}
+
+.session {
+    display: flex;
+    gap: 20px;
+    padding: 15px 20px;
+    border-bottom: 1px solid #CFE3DF;
+}
+
+.session h3 {
+    margin: 0 0 5px;
+}
+
+.time {
+    color: #0F766E;
+    font-weight: bold;
+}
+
+.partners {
+    overflow-x: auto;
+    padding: 16px;
+}
+
+.partners-row {
+    display: flex;
+    gap: 14px;
+    width: 1218px;
+}
+
+.partners-row span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 0 140px;
+    height: 70px;
+    background-color: #DDF3EE;
+    color: #0F766E;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.card {
+    padding: 20px;
+    margin-top: 24px;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card p {
+    color: #163A3B;
+    margin-bottom: 10px;
+}
+
+footer {
+    border-top: 1px solid #CFE3DF;
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+.help-link {
+    position: fixed;
+    bottom: 20px;
+    inset-inline-end: 20px;
+    background-color: #0F766E;
+    color: #FFFFFF;
+    font-size: 18px;
+    padding: 10px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+}

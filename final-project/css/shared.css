@@ -99,6 +99,23 @@ a:focus-visible {
     margin: 8px 0 0;
 }
 
+.heading-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.text-link {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
 .page-intro {
     padding: 40px 0 32px;
 }
@@ -270,7 +287,7 @@ a:focus-visible {
 .course-top {
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     height: 112px;
     padding: 20px;
     background-color: var(--soft-green);

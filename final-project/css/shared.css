@@ -60,7 +60,8 @@ a {
     color: inherit;
 }
 
-a:focus-visible {
+a:focus-visible,
+[tabindex]:focus-visible {
     outline: 3px solid var(--warm);
     outline-offset: 4px;
 }

@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مدار | أساسيات تطوير الويب</title>
   <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/course.css">
 </head>
 
 <body>
@@ -28,12 +29,122 @@
     </div>
   </header>
 
-  <main>
-    <section class="section">
-      <div class="container">
-        <h1>أساسيات تطوير الويب</h1>
-      </div>
+  <main class="container">
+    <section class="page-intro">
+      <nav class="breadcrumb" aria-label="مسار الصفحة">
+        <a href="index.html">الرئيسية</a>
+        <span>/</span>
+        <a href="courses.html">الدورات</a>
+        <span>/</span>
+        <span class="muted-text">أساسيات تطوير الويب</span>
+      </nav>
+      <span class="badge">المسار الأساسي</span>
+      <h1>أساسيات تطوير الويب</h1>
+      <p class="muted-text">تعلّم كيف تبني موقعًا واضحًا ومتجاوبًا، من هيكل الصفحة إلى آخر تفصيلة.</p>
     </section>
+
+    <div class="course-layout">
+      <aside class="card course-summary">
+        <span class="badge warm-badge">تعلّم بالتطبيق</span>
+        <p class="price"><strong>60</strong> <span>دينار</span></p>
+        <p class="summary-note">دورة تدريبية افتراضية</p>
+
+        <dl class="summary-details">
+          <div>
+            <dt>المدة</dt>
+            <dd>6 أسابيع</dd>
+          </div>
+          <div>
+            <dt>اللقاءات</dt>
+            <dd>12 لقاء</dd>
+          </div>
+          <div>
+            <dt>المستوى</dt>
+            <dd>مبتدئ</dd>
+          </div>
+        </dl>
+
+        <div class="summary-buttons">
+          <a href="schedule.html#week-1" class="btn primary-btn">شاهد المواعيد</a>
+          <a href="assets/guide.pdf" class="btn secondary-btn" download>تحميل دليل الدورة</a>
+        </div>
+        <a href="#syllabus" class="text-link summary-link">انتقل إلى خطة التعلّم ↓</a>
+      </aside>
+
+      <div class="course-content">
+        <section class="card">
+          <h2>ما الذي ستبنيه؟</h2>
+          <p class="muted-text">صفحات منظمة، بطاقات مرنة، وتنقلات تعمل بين أجزاء الموقع. ستتعلم اتخاذ قرارات واضحة، واختبارها بدل الاكتفاء بالشكل الأول.</p>
+          <ul class="build-list">
+            <li>كتابة محتوى HTML واضح ومنظم.</li>
+            <li>بناء تصميم يتكيّف مع مساحة الشاشة.</li>
+            <li>إعادة استخدام المكونات في أكثر من صفحة.</li>
+          </ul>
+        </section>
+
+        <section id="syllabus">
+          <h2 class="content-title">خطة التعلّم</h2>
+          <div class="syllabus">
+            <div class="lesson">
+              <span class="lesson-number">01</span>
+              <div>
+                <h3>لغة الصفحة</h3>
+                <p>عناصر HTML، النصوص، القوائم، الصور والروابط.</p>
+              </div>
+            </div>
+            <div class="lesson">
+              <span class="lesson-number">02</span>
+              <div>
+                <h3>الشكل والمساحة</h3>
+                <p>الألوان والخطوط وBox Model وحدود العناصر.</p>
+              </div>
+            </div>
+            <div class="lesson">
+              <span class="lesson-number">03</span>
+              <div>
+                <h3>ترتيب مرن</h3>
+                <p>Flexbox وGrid ومحاذاة العناصر داخل الخلايا.</p>
+              </div>
+            </div>
+            <div class="lesson">
+              <span class="lesson-number">04</span>
+              <div>
+                <h3>المكان والتمرير</h3>
+                <p>Positioning وOverflow وقراءة المحتوى الطويل.</p>
+              </div>
+            </div>
+            <div class="lesson">
+              <span class="lesson-number">05</span>
+              <div>
+                <h3>صفحات مترابطة</h3>
+                <p>المسارات النسبية ووجهات الروابط والإطارات.</p>
+              </div>
+            </div>
+            <div class="lesson">
+              <span class="lesson-number">06</span>
+              <div>
+                <h3>مشروع متكامل</h3>
+                <p>مكونات مشتركة واختبار الشاشات ثم تسليم العمل.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>معاينة مساحة التعلّم</h2>
+          <p class="muted-text">جرّب الروابط داخل المعاينة، ولاحظ أين تفتح الصفحة.</p>
+          <iframe class="preview-frame" src="widgets/preview.html" title="معاينة مساحة التعلّم"></iframe>
+        </section>
+
+        <section>
+          <h2 class="content-title">مصادر تكمّل رحلتك</h2>
+          <div class="resources">
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a" target="_blank" rel="noopener">مرجع روابط HTML ↗</a>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout/Box_alignment" target="_blank" rel="noreferrer">مرجع محاذاة Grid ↗</a>
+          </div>
+        </section>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">

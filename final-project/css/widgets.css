@@ -1,0 +1,100 @@
+body {
+    padding: 16px;
+    background-color: var(--page-bg);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.widget-badge {
+    display: inline-block;
+    margin-bottom: 8px;
+    padding: 3px 8px;
+    background-color: var(--soft-green);
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 1.6;
+    border-radius: 999px;
+}
+
+.widget-text {
+    margin: 0 0 12px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.session-frame {
+    display: block;
+    width: 100%;
+    height: 190px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.session-card {
+    padding: 16px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.target-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.target-links a {
+    padding: 7px 10px;
+    background-color: var(--surface);
+    color: var(--primary);
+    font-size: 12px;
+    line-height: 1.7;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.target-links a:hover {
+    background-color: var(--soft-green);
+}
+
+.target-links a:focus-visible {
+    outline-offset: 2px;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+
+    .session-frame {
+        height: 240px;
+    }
+
+    .session-card {
+        padding: 12px;
+    }
+
+    .target-links {
+        gap: 6px;
+    }
+
+    .target-links a {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+}

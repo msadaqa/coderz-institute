@@ -1,0 +1,161 @@
+.schedule-layout {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 32px;
+    align-items: start;
+}
+
+.agenda-box {
+    height: 440px;
+    overflow: auto;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.agenda-title {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 24px;
+    background-color: var(--dark);
+    color: #FFFFFF;
+}
+
+.agenda-title h2 {
+    font-size: 20px;
+}
+
+.meeting {
+    display: grid;
+    grid-template-columns: 88px 1fr;
+    gap: 20px;
+    padding: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.meeting:last-child {
+    border-bottom: none;
+}
+
+.meeting-time {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--primary);
+}
+
+.meeting-day {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.meeting-hour {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: end;
+}
+
+.meeting h3 {
+    margin-block: 8px;
+    font-size: 18px;
+}
+
+.meeting p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.meeting .text-link {
+    font-size: 13px;
+}
+
+.reminder h2 {
+    margin-block: 12px;
+}
+
+.reminder .muted-text {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.reminder .btn {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.reminder-link {
+    display: block;
+    margin-top: 16px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.table-scroll {
+    overflow-x: auto;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.week-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.week-table caption {
+    padding: 16px 20px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: start;
+}
+
+.week-table th,
+.week-table td {
+    padding: 16px 20px;
+    border-top: 1px solid var(--border);
+    text-align: start;
+}
+
+.week-table th {
+    background-color: var(--soft-green);
+    color: var(--primary);
+}
+
+@media (max-width: 1023px) {
+    .schedule-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+}
+
+@media (max-width: 639px) {
+    .agenda-box {
+        height: 400px;
+    }
+
+    .agenda-title {
+        padding: 16px;
+    }
+
+    .agenda-title h2 {
+        font-size: 18px;
+    }
+
+    .meeting {
+        grid-template-columns: 68px 1fr;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .meeting h3 {
+        font-size: 16px;
+    }
+}

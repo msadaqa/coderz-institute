@@ -1,0 +1,25 @@
+.group-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0 32px;
+}
+
+.group-links a {
+    padding: 8px 18px;
+    background-color: var(--surface);
+    color: var(--primary);
+    font-size: 14px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+.group-links a:hover {
+    background-color: var(--soft-green);
+}
+
+.group-count {
+    margin: 0;
+    font-size: 13px;
+}
